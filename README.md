@@ -6,7 +6,7 @@ Currently learning Python, SQL, and data science through hands-on projects while
 
 ## Current Focus
 - Python data analysis
-- NHL shot data analytics
+- Sports/Car data analytics
 - Building foundational data science projects that increase in complexity
 
 ## Projects
